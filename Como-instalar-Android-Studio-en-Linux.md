@@ -20,4 +20,5 @@ Consejo: Añadir android-studio / bin / a su RUTA variable de entorno para que p
 4. El asistente de configuración de Android Studio le guía a pesar de que el resto de la instalación, que incluye la descarga de los componentes del SDK de Android que se requieren para el desarrollo.
 
 Si se desea importar este proyecto a Android Studio, una vez instalado se debe ir a File -> New -> Project from Version Control -> GitHub y luego pegar el link del proyecto sobre el campo Git Repository URL y presionar el Botón "Clone".
+
 En caso que esto no funcione, descargar el proyecto desde GitHub y mover la carpeta match-client a la carpeta donde se encuentran los proyectos de Android Studio. Luego, simplemente se debe ir a File -> Open y selecciona el proyecto "match-client".
